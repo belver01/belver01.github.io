@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无限流在暗黑童话里驭神_暗黑童话副本解析_驭神系统设定</title>
+<meta name="description" content="无限流在暗黑童话里驭神的专题官网，收录副本解析、规则怪谈、驭神系统设定与角色档案，带你进入暗黑童话式无限流世界。">
+<meta name="keywords" content="无限流在暗黑童话里驭神,暗黑童话,驭神,无限流,副本解析,规则怪谈">
+<meta name="author" content="无限流在暗黑童话里驭神">
+<meta property="og:title" content="无限流在暗黑童话里驭神_暗黑童话副本解析_驭神系统设定">
+<meta property="og:description" content="无限流在暗黑童话里驭神的专题官网，收录副本解析、规则怪谈、驭神系统设定与角色档案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12101c;
+  --ink-soft:#241f33;
+  --paper:#f4f1fb;
+  --paper-2:#e9e4f7;
+  --violet:#6a3fd4;
+  --violet-deep:#4a2796;
+  --violet-glow:#a688f5;
+  --gold:#e9b949;
+  --rose:#d95c8a;
+  --mist:#b9b2d4;
+  --line:rgba(106,63,212,.18);
+  --shadow:0 18px 48px rgba(24,16,52,.16);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 600px at 12% -8%, #ded3fb 0%, transparent 60%),
+    radial-gradient(900px 500px at 92% 6%, #f6dce9 0%, transparent 55%),
+    var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--violet-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--rose);}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--violet);color:#fff;}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto;}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,241,251,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:4.4rem;
+}
+.logo{
+  font-weight:900;font-size:1.06rem;letter-spacing:.02em;
+  color:var(--ink);white-space:nowrap;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .spark{
+  width:2rem;height:2rem;flex:none;border-radius:11px;
+  background:linear-gradient(140deg,var(--violet),var(--rose) 70%,var(--gold));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 18px rgba(106,63,212,.38);
+}
+.logo span.txt{white-space:normal;line-height:1.15;font-size:.95rem;max-width:11rem;}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--ink);color:#fff;border:0;border-radius:12px;
+  padding:.62rem .95rem;font-size:.95rem;cursor:pointer;font-weight:700;
+}
+.nav-toggle:hover{background:var(--violet-deep);}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.15rem;flex-wrap:wrap;}
+.main-nav a{
+  font-size:.9rem;font-weight:600;color:var(--ink-soft);
+  padding:.5rem .7rem;border-radius:10px;transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--violet);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--violet-deep);background:rgba(106,63,212,.11);
+  padding:.42rem .85rem;border-radius:999px;border:1px solid var(--line);
+}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3.05rem);line-height:1.2;
+  margin:.95rem 0 .85rem;letter-spacing:-.01em;
+}
+h1 .hl{
+  background:linear-gradient(100deg,var(--violet-deep),var(--rose) 60%,var(--gold));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.09rem);color:#3c3555;margin:0 0 1.5rem;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:13px;font-weight:800;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;text-align:center;
+}
+.btn-primary{background:linear-gradient(135deg,var(--violet),var(--violet-deep));color:#fff;box-shadow:0 12px 26px rgba(74,39,150,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(74,39,150,.4);color:#fff;}
+.btn-ghost{background:#fff;color:var(--violet-deep);border-color:var(--line);}
+.btn-ghost:hover{background:var(--paper-2);color:var(--violet-deep);border-color:var(--violet);}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:24px;box-shadow:var(--shadow);
+  border:1px solid rgba(255,255,255,.6);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-figure .tag{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(18,16,28,.82);color:#f6f1ff;backdrop-filter:blur(8px);
+  font-size:.8rem;font-weight:700;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.16);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:2.4rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:1rem .9rem;text-align:center;box-shadow:0 8px 22px rgba(24,16,52,.06);
+}
+.stat b{display:block;font-size:1.4rem;color:var(--violet-deep);}
+.stat small{color:#5b5478;font-size:.78rem;}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .kicker{
+  font-size:.76rem;font-weight:900;letter-spacing:.2em;color:var(--rose);text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,3vw,2.05rem);line-height:1.28;margin:.5rem 0 .6rem;}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.4;}
+.section-head p{color:#4a4366;margin:0;font-size:.98rem;}
+.band{background:linear-gradient(180deg,#ffffff 0%,#f7f4ff 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.band-dark{
+  background:
+    radial-gradient(700px 340px at 15% 0%, rgba(166,136,245,.28), transparent 62%),
+    radial-gradient(620px 320px at 88% 100%, rgba(217,92,138,.24), transparent 60%),
+    var(--ink);
+  color:#efeafd;border:0;
+}
+.band-dark h2,.band-dark h3{color:#fff;}
+.band-dark p,.band-dark li{color:#cfc7e8;}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.25rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 8px 24px rgba(24,16,52,.05);
+  transition:transform .26s ease,box-shadow .26s ease,border-color .26s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(24,16,52,.13);border-color:var(--violet-glow);}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(140deg,rgba(106,63,212,.14),rgba(217,92,138,.16));
+  font-size:1.2rem;margin-bottom:.85rem;
+}
+.card p{margin:0;color:#4a4366;font-size:.93rem;}
+.card .meta{
+  margin-top:1rem;display:flex;gap:.5rem;flex-wrap:wrap;font-size:.75rem;color:#6c6489;
+}
+.chip{
+  display:inline-block;padding:.18rem .6rem;border-radius:999px;
+  background:rgba(106,63,212,.1);border:1px solid var(--line);
+  font-size:.74rem;font-weight:700;color:var(--violet-deep);
+}
+.band-dark .chip{background:rgba(166,136,245,.16);border-color:rgba(166,136,245,.35);color:#dcd2fb;}
+
+/* ---------- filter / search ---------- */
+.toolbar{
+  display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.5rem;
+}
+.search-box{position:relative;flex:1 1 16rem;min-width:12rem;}
+.search-box input{
+  width:100%;padding:.72rem 2.4rem .72rem 1rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;font-family:inherit;color:var(--ink);
+}
+.search-box input::placeholder{color:#8f88ab;}
+.search-box .hint{
+  position:absolute;right:.7rem;top:50%;transform:translateY(-50%);color:#8f88ab;font-size:.9rem;
+}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+.tag-btn{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--violet-deep);font-weight:700;font-size:.85rem;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag-btn:hover{background:var(--paper-2);}
+.tag-btn[aria-pressed="true"]{background:var(--violet);color:#fff;border-color:var(--violet);}
+.empty-note{
+  display:none;padding:1.4rem;text-align:center;color:#5b5478;
+  background:#fff;border:1px dashed var(--violet-glow);border-radius:14px;
+}
+.empty-note.show{display:block;}
+
+/* ---------- dungeon cards ---------- */
+.dg{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .26s,box-shadow .26s,border-color .26s;
+  box-shadow:0 8px 24px rgba(24,16,52,.05);
+}
+.dg:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(24,16,52,.14);border-color:var(--violet-glow);}
+.dg figure{margin:0;position:relative;overflow:hidden;}
+.dg figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.dg:hover figure img{transform:scale(1.06);}
+.dg .lvl{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,16,28,.84);
+  color:var(--gold);font-size:.74rem;font-weight:800;padding:.3rem .68rem;border-radius:999px;letter-spacing:.04em;
+}
+.dg-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.dg-body h3{margin-bottom:.4rem;font-size:1.06rem;}
+.dg-body p{font-size:.9rem;color:#4a4366;margin:0 0 .9rem;}
+.dg .foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  border-top:1px solid var(--line);padding-top:.85rem;
+}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:11px;
+  padding:.4rem .75rem;font-size:.82rem;font-weight:700;color:var(--violet-deep);
+  cursor:pointer;transition:.2s;font-family:inherit;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover,.fav-btn:hover{background:var(--paper-2);}
+.like-btn.liked{background:var(--rose);color:#fff;border-color:var(--rose);}
+.fav-btn.saved{background:var(--gold);color:#241f33;border-color:var(--gold);}
+
+/* ---------- rules list ---------- */
+.rule-list{list-style:none;padding:0;margin:0;display:grid;gap:.85rem;}
+.rule-list li{
+  display:flex;gap:.85rem;align-items:flex-start;
+  background:rgba(255,255,255,.07);border:1px solid rgba(166,136,245,.22);
+  border-radius:14px;padding:.95rem 1.1rem;
+}
+.rule-list .num{
+  flex:none;width:1.9rem;height:1.9rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--violet-glow),var(--rose));
+  color:#12101c;font-weight:900;font-size:.85rem;
+}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.75rem;}
+details.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+details.faq-item summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:800;font-size:.98rem;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq-item summary::-webkit-details-marker{display:none;}
+details.faq-item summary::after{
+  content:"＋";font-weight:900;color:var(--violet);flex:none;transition:transform .25s;
+}
+details.faq-item[open] summary::after{content:"－";transform:rotate(0deg);}
+details.faq-item .faq-body{padding:0 1.15rem 1.1rem;color:#4a4366;font-size:.93rem;}
+
+/* ---------- characters ---------- */
+.char{
+  background:rgba(255,255,255,.06);border:1px solid rgba(166,136,245,.24);
+  border-radius:var(--radius);padding:1.2rem;transition:.26s;
+}
+.char:hover{background:rgba(255,255,255,.11);transform:translateY(-4px);border-color:var(--gold);}
+.char h3{font-size:1.04rem;margin-bottom:.15rem;}
+.char .role{font-size:.78rem;color:var(--gold);font-weight:800;letter-spacing:.06em;}
+.char p{font-size:.9rem;margin:.65rem 0 0;}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{
+  content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--violet),var(--rose),var(--gold));
+}
+.timeline li{position:relative;padding:0 0 1.6rem .4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.32rem;top:.55rem;width:.78rem;height:.78rem;border-radius:50%;
+  background:#fff;border:3px solid var(--violet);box-shadow:0 0 0 4px rgba(106,63,212,.14);
+}
+.timeline h3{font-size:1rem;margin-bottom:.2rem;}
+.timeline .when{font-size:.76rem;font-weight:800;color:var(--rose);letter-spacing:.06em;}
+.timeline p{margin:.35rem 0 0;font-size:.93rem;color:#4a4366;}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--violet-deep),#2b1a57 55%,#3a1240);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  box-shadow:0 26px 60px rgba(43,26,87,.4);
+}
+.cta h2{color:#fff;margin-bottom:.6rem;}
+.cta p{color:#d7cff2;margin:0 0 1.3rem;}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.cta .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.32);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.cta-panel{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:18px;padding:1.3rem;
+}
+.cta-panel ul{margin:0;padding-left:1.1rem;display:grid;gap:.5rem;font-size:.9rem;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:var(--ink);color:#b9b2d4;padding:3rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#b9b2d4;font-size:.88rem;}
+.site-footer a:hover,.site-footer a:focus{color:var(--gold);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b83a8;
+}
+
+/* ---------- toast & modal & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:12px;
+  font-size:.9rem;font-weight:700;box-shadow:0 16px 36px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  border:1px solid rgba(166,136,245,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,16,28,.62);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.92rem;color:#4a4366;}
+.modal .close{
+  position:absolute;top:.65rem;right:.75rem;border:0;background:var(--paper-2);
+  width:2.1rem;height:2.1rem;border-radius:50%;font-size:1.05rem;cursor:pointer;color:var(--ink);
+}
+.modal .close:hover{background:var(--violet);color:#fff;}
+.modal textarea{
+  width:100%;min-height:80px;border-radius:12px;border:1px solid var(--line);
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:110;
+  width:3rem;height:3rem;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(140deg,var(--violet),var(--violet-deep));color:#fff;font-size:1.05rem;
+  box-shadow:0 14px 30px rgba(74,39,150,.42);opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    gap:.2rem;padding:.6rem 0 .9rem;margin-left:0;
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.7rem .9rem;border-radius:12px;font-size:.95rem;}
+  .header-inner{flex-wrap:wrap;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .g3,.g2,.g4{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"无限流在暗黑童话里驭神",
+  "alternateName":"暗黑童话无限流驭神专题站",
+  "url":"https://www.darkfairytale-god.example/",
+  "description":"无限流在暗黑童话里驭神的专题官网，收录副本解析、规则怪谈、驭神系统设定与角色档案。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.darkfairytale-god.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="spark" aria-hidden="true">✦</span>
+      <span class="txt">无限流在暗黑童话里驭神</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">世界观</a>
+      <a href="#dungeon">副本档案</a>
+      <a href="#rules">驭神规则</a>
+      <a href="#cast">角色谱系</a>
+      <a href="#timeline">时间线</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">DARK FAIRYTALE · INFINITE FLOW</span>
+        <h1>无限流在暗黑童话里<span class="hl">驭神</span>：一本写给闯入者的副本生存志</h1>
+        <p class="lead">当熟悉的童话被重新改写，糖果屋的炉火只差一个坐标，铃兰的信折只差一句话，十二点整的钟声只差一个名字。无限流在暗黑童话里驭神，讲的是那些被推进副本的普通人，如何在七罪法则的缝隙中辨认神格、拆解规则、以凡人之躯握住神明的权柄。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dungeon">进入副本档案</a>
+          <a class="btn btn-ghost" href="#rules">查看驭神规则</a>
+        </div>
+        <div class="stats" aria-label="站点数据概览">
+          <div class="stat"><b>7</b><small>已解构神格</small></div>
+          <div class="stat"><b>36</b><small>收录副本</small></div>
+          <div class="stat"><b>12</b><small>规则怪谈条目</small></div>
+          <div class="stat"><b>9万</b><small>冒险者共鸣</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=70" alt="夜晚林间亮起微光的雾中森林，暗黑童话无限流副本世界的意象图" loading="lazy">
+        <figcaption class="tag">副本入口 · 雾钟林 · 子时开启</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">世界观总览</span>
+        <h2>暗黑童话不是布景，而是一套会呼吸的规则系统</h2>
+        <p>在无限流在暗黑童话里驭神的设定中，副本世界由旧童话的残页堆叠而成。每一页都带有作者留下的原始指令，玩家进入后要先读懂规则，再找到规则的持有者——也就是被称作“神”的意志。读懂了，就能驭神；读错一步，就会成为下一页的注脚。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">📖</div>
+          <h3>残页与副本</h3>
+          <p>每座副本都对应一页残缺的童话手稿。手稿的空白处写着神格的名字，抹去的部分则是被反复修改的死亡条件。冒险者的第一步任务，是找出被涂改过的句子。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🜂</div>
+          <h3>七罪与神格</h3>
+          <p>神格按七种罪性划分，贪婪、暴食、懒惰、色欲、傲慢、嫉妒、暴怒。每驭下一枚神格，玩家可短暂调用对应领域的一次权柄，代价是必须承担一条新的永久禁令。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔔</div>
+          <h3>钟声与时间</h3>
+          <p>所有副本共享同一套钟声计时。钟响一次是警告，钟响十二次是清算。暗黑童话里的时间从不匀速，玩家需要用纸条、蜡烛与影子来校准副本内的真实时辰。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧵</div>
+          <h3>命线与改稿</h3>
+          <p>每个角色背后都有一根命线。命线的另一端系在神的笔尖上。驭神的核心操作不是战斗，而是把笔尖从神的手中挪开，让命线的落点回到自己手里。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌫️</div>
+          <h3>语境污染</h3>
+          <p>长期停留在暗黑童话副本中的人，会逐渐被童话的叙事口吻同化，说话开始押韵，判断开始遵循“故事需要”。这种状态被称为语境污染，是无限流副本里最难察觉的失血。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚖️</div>
+          <h3>公议庭</h3>
+          <p>副本之外设有公议庭，负责裁决规则冲突与神格归属。公议庭不提供救援，只提供记录。所有玩家都知道，能被记录下来的名字，才有机会走出下一轮。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DUNGEON -->
+  <section id="dungeon">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">副本档案 · 可筛选</span>
+        <h2>无限流在暗黑童话里驭神的高危副本解析</h2>
+        <p>以下副本按神格难度与规则复杂程度整理。你可以使用搜索框或标签筛选，快速定位想看的暗黑童话副本解析。点击卡片上的点赞与收藏按钮，可以直接标记你最想挑战的那一间。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr" for="searchInput">搜索副本</label>
+          <input id="searchInput" type="search" placeholder="输入副本名、神格或关键词，如：糖果屋 / 嫉妒" autocomplete="off">
+          <span class="hint" aria-hidden="true">⌕</span>
+        </div>
+        <div class="tags" role="group" aria-label="按神格筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="贪婪" aria-pressed="false">贪婪</button>
+          <button class="tag-btn" data-tag="暴食" aria-pressed="false">暴食</button>
+          <button class="tag-btn" data-tag="傲慢" aria-pressed="false">傲慢</button>
+          <button class="tag-btn" data-tag="嫉妒" aria-pressed="false">嫉妒</button>
+          <button class="tag-btn" data-tag="暴怒" aria-pressed="false">暴怒</button>
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的副本。换一个关键词试试，比如“钟楼”“铃兰”或“神格”。</p>
+
+      <div class="grid g3" id="dungeonGrid">
+
+        <article class="dg" data-tags="暴食 贪婪">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503401633208-8667b5a4a7cf?auto=format&fit=crop&w=900&q=70" alt="深色树林中一座老屋的窗户透出昏黄灯光，暗黑童话糖果屋副本场景" loading="lazy">
+            <span class="lvl">A 级 · 暴食</span>
+          </figure>
+          <div class="dg-body">
+            <h3>糖果屋 · 炉火不熄</h3>
+            <p>规则要求你在日落前吃掉三块糖果，否则炉火会熄；但糖果是屋内唯一不能被消耗掉的东西。破解点在于把糖藏进袖口，用炉灰替换。神格名为“炉神”，驭下后可获一次抵消火焰伤害的权柄。</p>
+            <div class="meta"><span class="chip">规则陷阱</span><span class="chip">双神格</span></div>
+            <div class="foot">
+              <button class="like-btn" data-likes="318" aria-pressed="false">♥ 318</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dg" data-tags="傲慢">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=900&q=70" alt="夜晚高耸的钟楼剪影，暗黑童话十二点钟声副本意象" loading="lazy">
+            <span class="lvl">S 级 · 傲慢</span>
+          </figure>
+          <div class="dg-body">
+            <h3>十二点钟楼</h3>
+            <p>钟楼里住着一位不许任何人抬头看的神。规则写的是“不要仰望”，实际真正的禁令是“不要被看见你在仰望”。破解方式是闭眼数钟声。神格名为“刻度神”，驭下后可将一次致命倒计时延缓三十秒。</p>
+            <div class="meta"><span class="chip">时间计量</span><span class="chip">高致死</span></div>
+            <div class="foot">
+              <button class="like-btn" data-likes="742" aria-pressed="false">♥ 742</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dg" data-tags="嫉妒">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="白色铃兰与暗色调花瓣特写，暗黑童话铃兰信折副本意象" loading="lazy">
+            <span class="lvl">B 级 · 嫉妒</span>
+          </figure>
+          <div class="dg-body">
+            <h3>铃兰信折</h3>
+            <p>每收到一封铃兰信的人，都会被要求复制对方的美貌。副本里没有美貌，只有镜面。嫉妒之神以复制为食。破解方法是在信纸背面写下自己的缺陷，让复制品失去参照。驭下“镜神”后可凝聚一枚镜像护盾。</p>
+            <div class="meta"><span class="chip">心理博弈</span><span class="chip">镜像规则</span></div>
+            <div class="foot">
+              <button class="like-btn" data-likes="204" aria-pressed="false">♥ 204</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dg" data-tags="贪婪">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="深夜山脊上的一盏孤灯，暗黑童话守灯人副本场景" loading="lazy">
+            <span class="lvl">A 级 · 贪婪</span>
+          </figure>
+          <div class="dg-body">
+            <h3>守灯人的第七盏</h3>
+            <p>副本里有七盏灯必须长明，但只提供六份灯油。守灯人会每天问你“要不要再添一根灯芯”。任何一次贪心的回答都会让你替换掉守灯人的位置。破解方式是把油分给同行者，让“分”成为新的规则。</p>
+            <div class="meta"><span class="chip">合作向</span><span class="chip">资源分配</span></div>
+            <div class="foot">
+              <button class="like-btn" data-likes="561" aria-pressed="false">♥ 561</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dg" data-tags="暴怒">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=900&q=70" alt="暗红色火光映照的断誓广场，暗黑童话暴怒神格副本场景" loading="lazy">
+            <span class="lvl">S 级 · 暴怒</span>
+          </figure>
+          <div class="dg-body">
+            <h3>断誓广场</h3>
+            <p>广场中央的誓言碑会不断重复玩家最想毁掉的那句话。每重复一次，副本温度就上升一度。真正的通关条件是不作任何回应，用沉默让誓言自行失效。驭下“雷神”后，可在一次受击时反震伤害。</p>
+            <div class="meta"><span class="chip">情绪管理</span><span class="chip">反伤机制</span></div>
+            <div class="foot">
+              <button class="like-btn" data-likes="389" aria-pressed="false">♥ 389</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dg" data-tags="傲慢 嫉妒">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="薄雾笼罩的湖面与远山，暗黑童话沉湖副本意象" loading="lazy">
+            <span class="lvl">A 级 · 傲慢</span>
+          </figure>
+          <div class="dg-body">
+            <h3>沉湖的倒影之城</h3>
+            <p>湖面下方有一座与岸上完全相同的城，只是所有倒影都比本体先说话。规则要求岸上的人不得纠正倒影，否则会被拉入湖中。破解方式是主动承认自己说错了一句话，让倒影失去“更正确”的身份。</p>
+            <div class="meta"><span class="chip">语义陷阱</span><span class="chip">双生规则</span></div>
+            <div class="foot">
+              <button class="like-btn" data-likes="455" aria-pressed="false">♥ 455</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules" class="band-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">驭神规则</span>
+        <h2>七条暗黑童话通用准则：读懂它们，才谈得上驭神</h2>
+        <p>无论副本如何改稿，无限流在暗黑童话里驭神的底层逻辑始终稳定。以下七条准则来自公议庭的公开记录，是所有闯关者进入副本前的必读条目。</p>
+      </div>
+
+      <div class="grid g2" style="align-items:start;">
+        <ul class="rule-list">
+          <li><span class="num">1</span><div><h3>规则优先于常识</h3><p>副本内的物理法则会被叙事口吻覆盖。凡是文本写明的禁令，都比直觉更可信，也更容易被改写。</p></div></li>
+          <li><span class="num">2</span><div><h3>神格从不主动现身</h3><p>神格只通过异常现象说话：多出一根蜡烛、少了一次钟响、镜子里的自己慢了半拍，都是神格在讲话。</p></div></li>
+          <li><span class="num">3</span><div><h3>契约必须双脚落地</h3><p>口头承诺在暗黑童话里没有约束力，只有在场者共同见证并触碰实物时，契约才会生效。</p></div></li>
+          <li><span class="num">4</span><div><h3>不能数清的东西不要数</h3><p>数量不明的对象（台阶、乌鸦、名字）一旦被数清，就会自动补齐到整数，而补齐的部分通常不是活物。</p></div></li>
+        </ul>
+        <ul class="rule-list">
+          <li><span class="num">5</span><div><h3>流泪是最后的豁免</h3><p>在副本中为他人流泪，可抵消一次规则惩罚，但同一副本内只能使用一次，且无法用于抵消自己的死亡。</p></div></li>
+          <li><span class="num">6</span><div><h3>名字可以被抵押</h3><p>主动交出名字能换取一次额外机会，代价是副本外的人会逐渐忘记你。名字赎回前，不要期待援助。</p></div></li>
+          <li><span class="num">7</span><div><h3>副本会记得你说过的话</h3><p>所有进入副本的发言都会被旧童话的手稿收录。在暗黑童话里撒谎不是违规，而是留下一个可以被追索的漏洞。</p></div></li>
+          <li><span class="num">✦</span><div><h3>补充：驭神不是击败</h3><p>驭神的完成标志是神格承认你的解释权，而非战斗胜利。解释权一旦成立，副本会自行翻到下一页。</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAST -->
+  <section id="cast">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">角色谱系</span>
+        <h2>被困在暗黑童话里的十二个名字</h2>
+        <p>无限流在暗黑童话里驭神的角色设计遵循一条原则：每个人都曾经是某一页童话里的配角，后来才拿起笔。以下为公议庭存档中记录最完整的三组人物关系。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="char" style="background:#fff;border-color:var(--line);">
+          <span class="role">C 级 · 手稿校订员</span>
+          <h3>迟引</h3>
+          <p>在糖果屋副本中坚持用铅笔记录规则，笔尖削得极短。她的能力是“批注”：可以在页边空白处补一句新规则，但每补一句，自己就要忘记一次原本的写法。迟引的晋升方向是双神格兼容，代价是长期语境污染。</p>
+        </article>
+        <article class="char" style="background:#fff;border-color:var(--line);">
+          <span class="role">A 级 · 钟声听辨者</span>
+          <h3>柏识</h3>
+          <p>能够分辨钟声间隔里的细微错位，也因此最早察觉十二点钟楼的刻度神在偷走时间。柏识不与人结盟，习惯独自校准副本时辰；他的命线一度被神格改稿，最终靠一次沉默反夺解释权。</p>
+        </article>
+        <article class="char" style="background:#fff;border-color:var(--line);">
+          <span class="role">B 级 · 镜面记录者</span>
+          <h3>周窑</h3>
+          <p>随身带三面小镜，习惯把同伴说过的关键句子复述一遍。她认为暗黑童话里的危险来自“话被改”，而不是“人被伤”。周窑在铃兰信折副本中写下自己的缺陷，成为首个以承认失败的方式完成驭神的人。</p>
+        </article>
+      </div>
+
+      <div class="grid g2" style="margin-top:1.25rem;">
+        <article class="card">
+          <h3>“解释权”是角色成长的核心</h3>
+          <p>公议庭的统计显示，能够稳定通关的玩家往往不是战斗力最强的，而是最擅长重述规则的人。同一句禁令，重新断句就会得到不同结果，这是无限流在暗黑童话里驭神最迷人的部分：胜负常常发生在标点符号之间。</p>
+        </article>
+        <article class="card">
+          <h3>神格并非敌人，而是被误读的作者</h3>
+          <p>七位神格原本只是童话手稿的作者侧写法，长期无人阅读后被扭曲成怪物。玩家在副本里真正的任务，是替它们把话说完，而不是把它们赶走。当一位神格被重新读懂，它便会在下个副本中以更温和的形态出现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">大事记</span>
+        <h2>暗黑童话副本体系的四个关键节点</h2>
+        <p>从第一页残稿被发现，到玩家建立起稳定的驭神流程，无限流在暗黑童话里驭神的世界观经历了四个清晰阶段，每一个阶段都改变了副本的打开方式。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="when">阶段一 · 残页期</span>
+          <h3>雾钟林首次开启</h3>
+          <p>最早进入副本的九人只带回一张焦边手稿，上面写着七种罪性的名字。此后雾钟林成为所有副本的入口，每条新路径都要先经过这片林子，听见一支不属于自己的铃。</p>
+        </li>
+        <li>
+          <span class="when">阶段二 · 立规期</span>
+          <h3>七罪法则确立</h3>
+          <p>公议庭成立，把零散的死亡条件整理成七条准则。此阶段副本死亡数最高的原因从“战斗失败”转为“误读规则”，促使玩家把阅读能力排在战斗力之前。</p>
+        </li>
+        <li>
+          <span class="when">阶段三 · 驭神期</span>
+          <h3>第一枚神格被承认</h3>
+          <p>糖果屋的炉神首次认可玩家的解释权，副本自行翻页。这一事件证明神格可以被谈判，也标志着无限流在暗黑童话里驭神从冒险故事转向一套可持续的系统。</p>
+        </li>
+        <li>
+          <span class="when">阶段四 · 公议期</span>
+          <h3>神格登记与语料封锁</h3>
+          <p>为避免语境污染扩散，公议庭对所有神格进行登记，并限制手稿复述。副本仍会打开，但不会在新玩家面前完整展示原文，只有通过校验者才能看到被涂改的句子。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="color:var(--gold);">投稿 / 订阅</span>
+          <h2>把你的副本记录，写进下一页手稿</h2>
+          <p>我们长期收集暗黑童话副本的实测记录、规则误读案例与神格解析。无论你只为糖果屋辩护，还是正在研究刻度神的钟声间隔，欢迎把你的发现交给我们，让更多闯关者少走一步弯路。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="openSubmit">提交副本记录</button>
+            <button class="btn btn-ghost" id="openAuthor">查看作者信息</button>
+          </div>
+        </div>
+        <div class="cta-panel">
+          <h3 style="color:#fff;font-size:1rem;margin-bottom:.7rem;">投稿须知</h3>
+          <ul>
+            <li>附上副本名称、神格标签与至少一条可复现的规则细节。</li>
+            <li>描述应以观察为主，避免直接复述手稿原文。</li>
+            <li>若涉及个人命线信息，请自行隐去姓名。</li>
+            <li>通过校验的记录将进入公议庭公开档案。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于无限流在暗黑童话里驭神的几个高频疑问</h2>
+        <p>以下问题来自新人闯关者最常提出的困惑，答案依据公议庭公开记录与多轮副本实测整理。</p>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>什么是“驭神”，它和通关有什么区别？</summary>
+          <div class="faq-body">通关只是满足副本的退出条件，而驭神意味着获得神格的解释权。前者让你离开，后者让你带走一份权柄。在无限流在暗黑童话里驭神的世界观中，只有完成驭神的人才算真正读完一页手稿，也才有资格翻开下一页。</div>
+        </details>
+        <details class="faq-item">
+          <summary>为什么暗黑童话副本里的规则总显得自相矛盾？</summary>
+          <div class="faq-body">矛盾通常来自旧手稿的反复涂改，被划掉的句子仍有残留，于是副本同时运行两套说法。破解的关键是找出时间上更早的那一句，并用它覆盖后来添加的部分。记住，暗黑童话里最早的规则往往最温和，也最接近作者本意。</div>
+        </details>
+        <details class="faq-item">
+          <summary>语境污染会带来什么后果，能否逆转？</summary>
+          <div class="faq-body">语境污染初期表现为说话不自觉押韵、判断偏向戏剧化；中期则会把现实中的他人也视作故事角色。逆转方式是离开副本并在现实语境中完成一次与叙事无关的劳动，比如修一把椅子，让语言重新落地。严重者需要公议庭的语料封锁。</div>
+        </details>
+        <details class="faq-item">
+          <summary>新手应该优先挑战哪一座副本？</summary>
+          <div class="faq-body">推荐从铃兰信折入手。它的规则简单、死亡条件清晰，且对合作要求不高，适合练习“读规则”的基本动作。等你能稳定识别镜子里的延迟，再去挑战守灯人的第七盏，那时你会更容易理解为什么要分享资源。</div>
+        </details>
+        <details class="faq-item">
+          <summary>同一枚神格可以被多人同时驭下吗？</summary>
+          <div class="faq-body">可以，但解释权会被稀释。多人共享一枚神格时，权柄效果变弱，风险是把彼此的误读叠加在一起。公议庭建议单副本内不超过两人共享同一神格，并明确由一人负责最终解释。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如果我在副本中说谎，会有什么影响？</summary>
+          <div class="faq-body">撒谎不会立刻触发惩罚，但会被手稿记录为“可追索漏洞”。一旦副本需要引用你曾经说过的话作为证据，这个漏洞就会自动展开。很多闯关者因此发现，在暗黑童话里最危险的不是敌人，而是自己说过的一句敷衍。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>无限流在暗黑童话里驭神</h4>
+        <p>一个专注暗黑童话副本解析、规则怪谈整理与驭神系统设定的专题站点。我们相信，读懂一句规则的空白，比赢得一场战斗更接近出口。</p>
+        <p><a href="#top">返回页面顶部 ↑</a></p>
+      </div>
+      <div>
+        <h4>专题栏目</h4>
+        <ul>
+          <li><a href="#about">世界观总览</a></li>
+          <li><a href="#dungeon">副本档案</a></li>
+          <li><a href="#rules">驭神规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>档案入口</h4>
+        <ul>
+          <li><a href="#cast">角色谱系</a></li>
+          <li><a href="#timeline">大事记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#" id="footSubmit">提交副本记录</a></li>
+          <li><a href="#" id="footCopy">复制本站链接</a></li>
+          <li><a href="#" id="footShare">分享给同行者</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 无限流在暗黑童话里驭神 · 专题内容均为虚构世界观设定</span>
+      <span>暗黑童话副本解析 · 规则怪谈 · 驭神系统</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dungeonGrid .dg'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var matchQ = q === '' || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var ok = matchTag && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = liked ? '♥ ' + (base + 1) : '♥ ' + base;
+      showToast(liked ? '已为这份副本解析点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该副本档案' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('链接已选好，请手动复制地址栏');
+      });
+    } else {
+      var tmp = document.createElement('input');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('请手动复制浏览器地址栏'); }
+      document.body.removeChild(tmp);
+    }
+  }
+  var footCopy = document.getElementById('footCopy');
+  if(footCopy){
+    footCopy.addEventListener('click', function(e){ e.preventDefault(); copyLink(); });
+  }
+  var footShare = document.getElementById('footShare');
+  if(footShare){
+    footShare.addEventListener('click', function(e){
+      e.preventDefault();
+      showToast('分享提示：复制链接发给你的同行者，一起读完这一页手稿');
+      copyLink();
+    });
+  }
+
+  /* ---------- 弹窗 ---------- */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalContent = document.getElementById('modalContent');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(html){
+    modalContent.innerHTML = html;
+    backdrop.classList.add('show');
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+    modalContent.innerHTML = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal();
+  });
+
+  function bindSubmitTriggers(){
+    var openSubmit = document.getElementById('openSubmit');
+    if(openSubmit){
+      openSubmit.addEventListener('click', function(){ openSubmitModal(); });
+    }
+    var footSubmit = document.getElementById('footSubmit');
+    if(footSubmit){
+      footSubmit.addEventListener('click', function(e){
+        e.preventDefault();
+        openSubmitModal();
+      });
+    }
+  }
+
+  function openSubmitModal(){
+    openModal(
+      '<h3 id="modalTitle">提交暗黑童话副本记录</h3>' +
+      '<p>请填写副本名称与关键规则观察。内容将进入公议庭审核队列，通过后公开。</p>' +
+      '<p><label for="subName" style="font-weight:700;font-size:.88rem;">副本名称</label>' +
+      '<input id="subName" type="text" placeholder="例如：糖果屋 · 炉火不熄" style="width:100%;padding:.7rem;border-radius:12px;border:1px solid #d9d3ee;margin:.35rem 0 .9rem;font-family:inherit;"></p>' +
+      '<p><label for="subText" style="font-weight:700;font-size:.88rem;">规则观察</label>' +
+      '<textarea id="subText" placeholder="描述你观察到的规则细节与破解思路"></textarea></p>' +
+      '<div style="display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;">' +
+      '<button class="btn btn-ghost" type="button" id="subCancel">取消</button>' +
+      '<button class="btn btn-primary" type="button" id="subSend">提交记录</button></div>'
+    );
+    document.getElementById('subCancel').addEventListener('click', closeModal);
+    document.getElementById('subSend').addEventListener('click', function(){
+      var name = document.getElementById('subName').value.trim();
+      var text = document.getElementById('subText').value.trim();
+      if(!name || !text){
+        showToast('请补全副本名称与规则观察');
+        return;
+      }
+      closeModal();
+      showToast('提交成功，记录已进入审核队列');
+    });
+  }
+
+  var openAuthor = document.getElementById('openAuthor');
+  if(openAuthor){
+    openAuthor.addEventListener('click', function(){
+      openModal(
+        '<h3 id="modalTitle">作者信息 · 手稿校订组</h3>' +
+        '<p>本站内容由“手稿校订组”整理，长期记录暗黑童话副本的规则细节与驭神流程。我们不做攻略速成，只希望把每一次误读都留下来，让后来者少走一步弯路。</p>' +
+        '<p>档案更新周期：每两周一次。近期重点关注十二点钟楼的钟声间隔、守灯人的资源分配，以及铃兰信折中的镜像延迟。</p>' +
+        '<p style="margin-bottom:0;"><button class="btn btn-primary" type="button" id="authorClose">好的，继续阅读</button></p>'
+      );
+      document.getElementById('authorClose').addEventListener('click', closeModal);
+    });
+  }
+
+  bindSubmitTriggers();
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
